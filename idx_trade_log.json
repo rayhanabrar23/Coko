@@ -1301,12 +1301,12 @@
     "entry": 3142.0,
     "sl": 2887.0,
     "tp": 3490.0,
-    "status": "OPEN",
-    "note": "Breakeven: belum | SL dinamis: 2,887",
-    "current_or_exit_price": 3240.0,
-    "pnl_pct": 3.12,
+    "status": "LOSS",
+    "note": "Closed LOSS",
+    "current_or_exit_price": 0.0,
+    "pnl_pct": -100.38,
     "fill_date": "2026-10-28",
-    "exit_date": null
+    "exit_date": "2026-11-02"
   },
   {
     "id": "2026-10-28_PTBA",
@@ -1318,9 +1318,9 @@
     "entry": 3201.0,
     "sl": 2945.0,
     "tp": 3764.0,
-    "status": "PENDING",
-    "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 3240.0,
+    "status": "CANCELLED",
+    "note": "Tidak pernah pullback ke level entry",
+    "current_or_exit_price": 0.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
