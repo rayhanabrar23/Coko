@@ -1324,5 +1324,65 @@
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
+  },
+  {
+    "id": "2026-12-01_ASII",
+    "ticker": "ASII",
+    "signal_date": "2026-12-01",
+    "signal": "\u2705 BUY",
+    "score": 64,
+    "regime": "Trending",
+    "entry": 5664.0,
+    "sl": 5373.0,
+    "tp": 6304.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-01_BBNI",
+    "ticker": "BBNI",
+    "signal_date": "2026-12-01",
+    "signal": "\u2705 BUY",
+    "score": 63,
+    "regime": "Transition",
+    "entry": 3615.0,
+    "sl": 3495.0,
+    "tp": 3879.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-01_ICBP",
+    "ticker": "ICBP",
+    "signal_date": "2026-12-01",
+    "signal": "\u2705 BUY",
+    "score": 64,
+    "regime": "Trending",
+    "entry": 7043.0,
+    "sl": 6723.0,
+    "tp": 7747.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-01_INDF",
+    "ticker": "INDF",
+    "signal_date": "2026-12-01",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Ranging",
+    "entry": 7092.0,
+    "sl": 6884.0,
+    "tp": 7400.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-01_BBTN",
+    "ticker": "BBTN",
+    "signal_date": "2026-12-01",
+    "signal": "\u2705 BUY",
+    "score": 63,
+    "regime": "Trending",
+    "entry": 1049.0,
+    "sl": 992.0,
+    "tp": 1174.0,
+    "status": "PENDING"
   }
 ]
