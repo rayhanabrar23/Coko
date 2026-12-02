@@ -1335,7 +1335,12 @@
     "entry": 5664.0,
     "sl": 5373.0,
     "tp": 6304.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 5800.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-01_BBNI",
@@ -1347,7 +1352,12 @@
     "entry": 3615.0,
     "sl": 3495.0,
     "tp": 3879.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 3680.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-01_ICBP",
@@ -1359,7 +1369,12 @@
     "entry": 7043.0,
     "sl": 6723.0,
     "tp": 7747.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 7225.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-01_INDF",
@@ -1371,7 +1386,12 @@
     "entry": 7092.0,
     "sl": 6884.0,
     "tp": 7400.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 7400.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-01_BBTN",
@@ -1383,6 +1403,23 @@
     "entry": 1049.0,
     "sl": 992.0,
     "tp": 1174.0,
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 1035.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
+  },
+  {
+    "id": "2026-12-02_PGAS",
+    "ticker": "PGAS",
+    "signal_date": "2026-12-02",
+    "signal": "\u2705 BUY",
+    "score": 64,
+    "regime": "Trending",
+    "entry": 1576.0,
+    "sl": 1500.0,
+    "tp": 1743.0,
     "status": "PENDING"
   }
 ]
