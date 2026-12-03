@@ -1337,7 +1337,7 @@
     "tp": 6304.0,
     "status": "PENDING",
     "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 5800.0,
+    "current_or_exit_price": 5575.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1354,7 +1354,7 @@
     "tp": 3879.0,
     "status": "PENDING",
     "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 3680.0,
+    "current_or_exit_price": 3620.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1388,7 +1388,7 @@
     "tp": 7400.0,
     "status": "PENDING",
     "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 7400.0,
+    "current_or_exit_price": 7375.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1405,7 +1405,7 @@
     "tp": 1174.0,
     "status": "PENDING",
     "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 1035.0,
+    "current_or_exit_price": 1000.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1420,6 +1420,35 @@
     "entry": 1576.0,
     "sl": 1500.0,
     "tp": 1743.0,
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 1590.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
+  },
+  {
+    "id": "2026-12-03_ASII",
+    "ticker": "ASII",
+    "signal_date": "2026-12-03",
+    "signal": "\u2705 BUY",
+    "score": 67,
+    "regime": "Trending",
+    "entry": 5491.0,
+    "sl": 5189.0,
+    "tp": 5900.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-03_ICBP",
+    "ticker": "ICBP",
+    "signal_date": "2026-12-03",
+    "signal": "\u2705 BUY",
+    "score": 67,
+    "regime": "Trending",
+    "entry": 7117.0,
+    "sl": 6822.0,
+    "tp": 7766.0,
     "status": "PENDING"
   }
 ]
