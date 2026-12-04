@@ -1335,9 +1335,9 @@
     "entry": 5664.0,
     "sl": 5373.0,
     "tp": 6304.0,
-    "status": "PENDING",
-    "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 5575.0,
+    "status": "CANCELLED",
+    "note": "Tidak pernah pullback ke level entry",
+    "current_or_exit_price": 0.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1352,9 +1352,9 @@
     "entry": 3615.0,
     "sl": 3495.0,
     "tp": 3879.0,
-    "status": "PENDING",
-    "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 3620.0,
+    "status": "CANCELLED",
+    "note": "Tidak pernah pullback ke level entry",
+    "current_or_exit_price": 0.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1369,9 +1369,9 @@
     "entry": 7043.0,
     "sl": 6723.0,
     "tp": 7747.0,
-    "status": "PENDING",
-    "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 7225.0,
+    "status": "CANCELLED",
+    "note": "Gap-down tembus SL sebelum sempat fill",
+    "current_or_exit_price": 0.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1386,9 +1386,9 @@
     "entry": 7092.0,
     "sl": 6884.0,
     "tp": 7400.0,
-    "status": "PENDING",
-    "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 7375.0,
+    "status": "CANCELLED",
+    "note": "Gap-down tembus SL sebelum sempat fill",
+    "current_or_exit_price": 0.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1403,9 +1403,9 @@
     "entry": 1049.0,
     "sl": 992.0,
     "tp": 1174.0,
-    "status": "PENDING",
-    "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 1000.0,
+    "status": "CANCELLED",
+    "note": "Tidak pernah pullback ke level entry",
+    "current_or_exit_price": 0.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1420,9 +1420,9 @@
     "entry": 1576.0,
     "sl": 1500.0,
     "tp": 1743.0,
-    "status": "PENDING",
-    "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 1590.0,
+    "status": "CANCELLED",
+    "note": "Gap-down tembus SL sebelum sempat fill",
+    "current_or_exit_price": 0.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1437,7 +1437,12 @@
     "entry": 5491.0,
     "sl": 5189.0,
     "tp": 5900.0,
-    "status": "PENDING"
+    "status": "CANCELLED",
+    "note": "Gap-down tembus SL sebelum sempat fill",
+    "current_or_exit_price": 0.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-03_ICBP",
@@ -1449,6 +1454,11 @@
     "entry": 7117.0,
     "sl": 6822.0,
     "tp": 7766.0,
-    "status": "PENDING"
+    "status": "CANCELLED",
+    "note": "Gap-down tembus SL sebelum sempat fill",
+    "current_or_exit_price": 0.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   }
 ]
