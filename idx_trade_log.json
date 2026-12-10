@@ -1460,5 +1460,53 @@
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
+  },
+  {
+    "id": "2026-12-10_ASII",
+    "ticker": "ASII",
+    "signal_date": "2026-12-10",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 5531.0,
+    "sl": 5255.0,
+    "tp": 5900.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-10_BBCA",
+    "ticker": "BBCA",
+    "signal_date": "2026-12-10",
+    "signal": "\u2705 BUY",
+    "score": 67,
+    "regime": "Trending",
+    "entry": 5831.0,
+    "sl": 5555.0,
+    "tp": 6200.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-10_ICBP",
+    "ticker": "ICBP",
+    "signal_date": "2026-12-10",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 7092.0,
+    "sl": 6829.0,
+    "tp": 7671.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-10_PGAS",
+    "ticker": "PGAS",
+    "signal_date": "2026-12-10",
+    "signal": "\u2705 BUY",
+    "score": 67,
+    "regime": "Trending",
+    "entry": 1596.0,
+    "sl": 1528.0,
+    "tp": 1746.0,
+    "status": "PENDING"
   }
 ]
