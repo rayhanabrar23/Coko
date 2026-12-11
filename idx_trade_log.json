@@ -1471,7 +1471,12 @@
     "entry": 5531.0,
     "sl": 5255.0,
     "tp": 5900.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 5625.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-10_BBCA",
@@ -1483,7 +1488,12 @@
     "entry": 5831.0,
     "sl": 5555.0,
     "tp": 6200.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 5975.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-10_ICBP",
@@ -1495,7 +1505,12 @@
     "entry": 7092.0,
     "sl": 6829.0,
     "tp": 7671.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 7275.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-10_PGAS",
@@ -1507,6 +1522,71 @@
     "entry": 1596.0,
     "sl": 1528.0,
     "tp": 1746.0,
+    "status": "OPEN",
+    "note": "Breakeven: belum | SL dinamis: 1,528",
+    "current_or_exit_price": 1605.0,
+    "pnl_pct": 0.56,
+    "fill_date": "2026-12-11",
+    "exit_date": null
+  },
+  {
+    "id": "2026-12-11_ASII",
+    "ticker": "ASII",
+    "signal_date": "2026-12-11",
+    "signal": "\u2705 BUY",
+    "score": 68,
+    "regime": "Trending",
+    "entry": 5552.0,
+    "sl": 5286.0,
+    "tp": 5900.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-11_BBCA",
+    "ticker": "BBCA",
+    "signal_date": "2026-12-11",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 5885.0,
+    "sl": 5624.0,
+    "tp": 6200.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-11_EXCL",
+    "ticker": "EXCL",
+    "signal_date": "2026-12-11",
+    "signal": "\u2705 BUY",
+    "score": 60,
+    "regime": "Trending",
+    "entry": 1847.0,
+    "sl": 1730.0,
+    "tp": 2104.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-11_ICBP",
+    "ticker": "ICBP",
+    "signal_date": "2026-12-11",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 7166.0,
+    "sl": 6908.0,
+    "tp": 7734.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-11_PGAS",
+    "ticker": "PGAS",
+    "signal_date": "2026-12-11",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 1581.0,
+    "sl": 1517.0,
+    "tp": 1722.0,
     "status": "PENDING"
   }
 ]
