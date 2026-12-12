@@ -1473,7 +1473,7 @@
     "tp": 5900.0,
     "status": "PENDING",
     "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 5625.0,
+    "current_or_exit_price": 5525.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1490,7 +1490,7 @@
     "tp": 6200.0,
     "status": "PENDING",
     "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 5975.0,
+    "current_or_exit_price": 5900.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1507,7 +1507,7 @@
     "tp": 7671.0,
     "status": "PENDING",
     "note": "Menunggu harga pullback ke level entry",
-    "current_or_exit_price": 7275.0,
+    "current_or_exit_price": 7200.0,
     "pnl_pct": 0,
     "fill_date": null,
     "exit_date": null
@@ -1522,10 +1522,10 @@
     "entry": 1596.0,
     "sl": 1528.0,
     "tp": 1746.0,
-    "status": "OPEN",
-    "note": "Breakeven: belum | SL dinamis: 1,528",
-    "current_or_exit_price": 1605.0,
-    "pnl_pct": 0.56,
+    "status": "PENDING",
+    "note": "Menunggu harga pullback ke level entry",
+    "current_or_exit_price": 1575.0,
+    "pnl_pct": 0,
     "fill_date": "2026-12-11",
     "exit_date": null
   },
@@ -1539,7 +1539,12 @@
     "entry": 5552.0,
     "sl": 5286.0,
     "tp": 5900.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu data hari berikutnya",
+    "current_or_exit_price": 5552.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-11_BBCA",
@@ -1551,7 +1556,12 @@
     "entry": 5885.0,
     "sl": 5624.0,
     "tp": 6200.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu data hari berikutnya",
+    "current_or_exit_price": 5885.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-11_EXCL",
@@ -1563,7 +1573,12 @@
     "entry": 1847.0,
     "sl": 1730.0,
     "tp": 2104.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu data hari berikutnya",
+    "current_or_exit_price": 1847.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-11_ICBP",
@@ -1575,7 +1590,12 @@
     "entry": 7166.0,
     "sl": 6908.0,
     "tp": 7734.0,
-    "status": "PENDING"
+    "status": "PENDING",
+    "note": "Menunggu data hari berikutnya",
+    "current_or_exit_price": 7166.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
   },
   {
     "id": "2026-12-11_PGAS",
@@ -1587,6 +1607,47 @@
     "entry": 1581.0,
     "sl": 1517.0,
     "tp": 1722.0,
+    "status": "PENDING",
+    "note": "Menunggu data hari berikutnya",
+    "current_or_exit_price": 1581.0,
+    "pnl_pct": 0,
+    "fill_date": null,
+    "exit_date": null
+  },
+  {
+    "id": "2026-12-12_BBCA",
+    "ticker": "BBCA",
+    "signal_date": "2026-12-12",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 5855.0,
+    "sl": 5586.0,
+    "tp": 6200.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-12_ICBP",
+    "ticker": "ICBP",
+    "signal_date": "2026-12-12",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 7092.0,
+    "sl": 6829.0,
+    "tp": 7671.0,
+    "status": "PENDING"
+  },
+  {
+    "id": "2026-12-12_PGAS",
+    "ticker": "PGAS",
+    "signal_date": "2026-12-12",
+    "signal": "\u2705 BUY",
+    "score": 61,
+    "regime": "Trending",
+    "entry": 1558.0,
+    "sl": 1492.0,
+    "tp": 1650.0,
     "status": "PENDING"
   }
 ]
